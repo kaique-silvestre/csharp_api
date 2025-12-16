@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "APICatalogo.Controllers.CatalagoController",
+    "Method": "Teste",
+    "RelativePath": "Catalago/Teste",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
