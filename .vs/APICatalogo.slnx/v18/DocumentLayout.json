@@ -1,22 +1,42 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\kaiqu\\Desktop\\biblioteca\\csharp_apis\\APICatalogo\\",
+  "WorkspaceRootPath": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{193D0836-5334-4C71-9A11-B8F88DBB1463}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\desktop\\biblioteca\\csharp_apis\\apicatalogo\\apicatalogo\\migrations\\20251215132754_migracaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193D0836-5334-4C71-9A11-B8F88DBB1463}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\migrations\\20251215132754_migracaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\onedrive\\documentos\\biblioteca\\apicatalogo\\apicatalogo\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{193D0836-5334-4C71-9A11-B8F88DBB1463}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\desktop\\biblioteca\\csharp_apis\\apicatalogo\\apicatalogo\\migrations\\20251215135745_ajustetabelas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193D0836-5334-4C71-9A11-B8F88DBB1463}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\migrations\\20251215135745_ajustetabelas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\onedrive\\documentos\\biblioteca\\apicatalogo\\apicatalogo\\context\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\context\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{193D0836-5334-4C71-9A11-B8F88DBB1463}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\desktop\\biblioteca\\csharp_apis\\apicatalogo\\apicatalogo\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193D0836-5334-4C71-9A11-B8F88DBB1463}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\onedrive\\documentos\\biblioteca\\apicatalogo\\apicatalogo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{193D0836-5334-4C71-9A11-B8F88DBB1463}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\desktop\\biblioteca\\csharp_apis\\apicatalogo\\apicatalogo\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193D0836-5334-4C71-9A11-B8F88DBB1463}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\onedrive\\documentos\\biblioteca\\apicatalogo\\apicatalogo\\controllers\\catalogocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\controllers\\catalogocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\onedrive\\documentos\\biblioteca\\apicatalogo\\apicatalogo\\migrations\\20251217125846_popularprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\migrations\\20251217125846_popularprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\onedrive\\documentos\\biblioteca\\apicatalogo\\apicatalogo\\migrations\\20251217124842_popularcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\migrations\\20251217124842_popularcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\onedrive\\documentos\\biblioteca\\apicatalogo\\apicatalogo\\migrations\\20251215132754_migracaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\migrations\\20251215132754_migracaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\onedrive\\documentos\\biblioteca\\apicatalogo\\apicatalogo\\migrations\\20251217124842_popularcategorias.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\migrations\\20251217124842_popularcategorias.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|c:\\users\\kaiqu\\onedrive\\documentos\\biblioteca\\apicatalogo\\apicatalogo\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EBD5A0-FA71-BF41-FADA-815DEE748B54}|APICatalogo\\APICatalogo.csproj|solutionrelative:apicatalogo\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,63 +46,120 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20251215132754_MigracaoInicial.cs",
-              "DocumentMoniker": "C:\\Users\\kaiqu\\Desktop\\biblioteca\\csharp_apis\\APICatalogo\\APICatalogo\\Migrations\\20251215132754_MigracaoInicial.cs",
-              "RelativeDocumentMoniker": "APICatalogo\\Migrations\\20251215132754_MigracaoInicial.cs",
-              "ToolTip": "C:\\Users\\kaiqu\\Desktop\\biblioteca\\csharp_apis\\APICatalogo\\APICatalogo\\Migrations\\20251215132754_MigracaoInicial.cs",
-              "RelativeToolTip": "APICatalogo\\Migrations\\20251215132754_MigracaoInicial.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T13:58:50.402Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "20251215135745_AjusteTabelas.cs",
-              "DocumentMoniker": "C:\\Users\\kaiqu\\Desktop\\biblioteca\\csharp_apis\\APICatalogo\\APICatalogo\\Migrations\\20251215135745_AjusteTabelas.cs",
-              "RelativeDocumentMoniker": "APICatalogo\\Migrations\\20251215135745_AjusteTabelas.cs",
-              "ToolTip": "C:\\Users\\kaiqu\\Desktop\\biblioteca\\csharp_apis\\APICatalogo\\APICatalogo\\Migrations\\20251215135745_AjusteTabelas.cs",
-              "RelativeToolTip": "APICatalogo\\Migrations\\20251215135745_AjusteTabelas.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T13:57:45.39Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Produto.cs",
-              "DocumentMoniker": "C:\\Users\\kaiqu\\Desktop\\biblioteca\\csharp_apis\\APICatalogo\\APICatalogo\\Models\\Produto.cs",
-              "RelativeDocumentMoniker": "APICatalogo\\Models\\Produto.cs",
-              "ToolTip": "C:\\Users\\kaiqu\\Desktop\\biblioteca\\csharp_apis\\APICatalogo\\APICatalogo\\Models\\Produto.cs",
-              "RelativeToolTip": "APICatalogo\\Models\\Produto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T13:50:40.689Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Categoria.cs",
-              "DocumentMoniker": "C:\\Users\\kaiqu\\Desktop\\biblioteca\\csharp_apis\\APICatalogo\\APICatalogo\\Models\\Categoria.cs",
-              "RelativeDocumentMoniker": "APICatalogo\\Models\\Categoria.cs",
-              "ToolTip": "C:\\Users\\kaiqu\\Desktop\\biblioteca\\csharp_apis\\APICatalogo\\APICatalogo\\Models\\Categoria.cs",
-              "RelativeToolTip": "APICatalogo\\Models\\Categoria.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Context\\DbContext.cs",
+              "RelativeDocumentMoniker": "APICatalogo\\Context\\DbContext.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Context\\DbContext.cs",
+              "RelativeToolTip": "APICatalogo\\Context\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T13:49:08.9Z",
+              "WhenOpened": "2025-12-17T13:27:16.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "APICatalogo\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "APICatalogo\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:26:44.504Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Program.cs",
+              "RelativeDocumentMoniker": "APICatalogo\\Program.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Program.cs",
+              "RelativeToolTip": "APICatalogo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:10:53.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CatalogoController.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Controllers\\CatalogoController.cs",
+              "RelativeDocumentMoniker": "APICatalogo\\Controllers\\CatalogoController.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Controllers\\CatalogoController.cs",
+              "RelativeToolTip": "APICatalogo\\Controllers\\CatalogoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:07:54.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251217125846_PopularProdutos.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Migrations\\20251217125846_PopularProdutos.cs",
+              "RelativeDocumentMoniker": "APICatalogo\\Migrations\\20251217125846_PopularProdutos.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Migrations\\20251217125846_PopularProdutos.cs",
+              "RelativeToolTip": "APICatalogo\\Migrations\\20251217125846_PopularProdutos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:58:46.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251215132754_MigracaoInicial.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Migrations\\20251215132754_MigracaoInicial.cs",
+              "RelativeDocumentMoniker": "APICatalogo\\Migrations\\20251215132754_MigracaoInicial.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Migrations\\20251215132754_MigracaoInicial.cs",
+              "RelativeToolTip": "APICatalogo\\Migrations\\20251215132754_MigracaoInicial.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:49:52.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251217124842_PopularCategorias.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Migrations\\20251217124842_PopularCategorias.Designer.cs",
+              "RelativeDocumentMoniker": "APICatalogo\\Migrations\\20251217124842_PopularCategorias.Designer.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Migrations\\20251217124842_PopularCategorias.Designer.cs",
+              "RelativeToolTip": "APICatalogo\\Migrations\\20251217124842_PopularCategorias.Designer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:49:29.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251217124842_PopularCategorias.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Migrations\\20251217124842_PopularCategorias.cs",
+              "RelativeDocumentMoniker": "APICatalogo\\Migrations\\20251217124842_PopularCategorias.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Migrations\\20251217124842_PopularCategorias.cs",
+              "RelativeToolTip": "APICatalogo\\Migrations\\20251217124842_PopularCategorias.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:48:42.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "APICatalogo\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\OneDrive\\Documentos\\biblioteca\\APICatalogo\\APICatalogo\\Models\\Categoria.cs",
+              "RelativeToolTip": "APICatalogo\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:49:08.9Z"
             }
           ]
         }
